@@ -42,6 +42,8 @@ Known limitation: the category check looks for capitalised category words, so a 
 starts with e.g. "Good news" would be rejected (the prompt tells the model to avoid this; retries
 usually fix it).
 
+<img width="697" height="535" alt="image" src="https://github.com/user-attachments/assets/eb65c295-f53a-45fd-bb61-eacc92fc0acb" />
+
 ## 3. Model used
 `llama-3.3-70b-versatile` via the Groq API (override with `GROQ_MODEL`). Temperature 0.3, JSON mode.
 
@@ -73,3 +75,8 @@ Push to GitHub → share.streamlit.io → *New app* → `app.py` → **Advanced 
 ## Repository layout
 `app.py` UI · `aqi_core.py` pandas logic · `ai_tools.py` Groq + validation · `charts.py` chart ·
 `prompts/` · `data/` · `scripts/` · `tests/` · `test-log.md` · `.env.example`
+
+
+https://github.com/user-attachments/assets/c7c4727f-8a12-407f-bd70-3d3f30c43817
+
+
